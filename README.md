@@ -72,38 +72,7 @@ NallaNudi/
 
 ---
 
-## ⚙️ Installation & Setup
 
-### Step 1: Clone Repository
-
-```bash
-git clone https://github.com/yourusername/NallaNudi.git
-```
-
-### Step 2: Open in Android Studio
-
-1. Open Android Studio
-2. Click on:
-   ```text
-   Open Existing Project
-   ```
-3. Select the project folder
-
-### Step 3: Sync Gradle
-
-Allow Android Studio to:
-- Download dependencies
-- Sync Gradle files
-
-### Step 4: Run Application
-
-1. Connect Android device or start emulator
-2. Click:
-   ```text
-   Run ▶
-   ```
-
----
 
 ## 💻 Requirements
 
